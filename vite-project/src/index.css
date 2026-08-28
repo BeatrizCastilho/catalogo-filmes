@@ -1,0 +1,115 @@
+/* ==========================================================================
+   CEREJINHA DA MORANGUINHO - URBAN CINEMA DESIGN SYSTEM
+   Theme: Dark Purple, Hot Cherry Pink, Neon Urban Glow & Popstar Glamour
+   ========================================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&family=Syne:wght@700;800&display=swap');
+
+:root {
+  /* Fundo Urbano / Cinema VIP */
+  --bg-deep-night: #0b0514;
+  --bg-purple-dark: #150a26;
+  --bg-card-glass: rgba(28, 14, 48, 0.75);
+  --bg-card-hover: rgba(43, 20, 74, 0.85);
+
+  /* Paleta Cerejinha Popstar */
+  --cherry-hot: #ff006e;
+  --cherry-neon: #ff2a85;
+  --cherry-soft: #ff85c0;
+  --cherry-light: #ffd0e6;
+
+  /* Roxo Urbano & Elétrico */
+  --purple-main: #8a2be2;
+  --purple-deep: #4c1d95;
+  --purple-glow: rgba(138, 43, 226, 0.4);
+
+  /* Contrastes de Cinema Urbano (Letreiro Neon) */
+  --urban-cyan: #00f5d4;
+  --urban-cyan-glow: rgba(0, 245, 212, 0.35);
+  --star-gold: #ffbe0b;
+
+  /* Tipografia & Bordas */
+  --text-main: #ffffff;
+  --text-muted: #c8b3e6;
+  --text-dark-muted: #8b73a8;
+  --border-line: rgba(255, 133, 192, 0.18);
+  --border-glow: rgba(255, 0, 110, 0.4);
+
+  /* Sombras & Neons */
+  --shadow-cherry: 0 10px 30px rgba(255, 0, 110, 0.35);
+  --shadow-purple: 0 15px 35px rgba(21, 10, 38, 0.7);
+  --glass-blur: blur(16px);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  color-scheme: dark;
+}
+
+body {
+  min-height: 100vh;
+  width: 100%;
+  background-color: var(--bg-deep-night);
+  /* Fundo Urbano com luzes radiais estilo letreiro de cinema noturno */
+  background-image: 
+    radial-gradient(circle at 15% 15%, rgba(255, 0, 110, 0.18) 0%, transparent 40%),
+    radial-gradient(circle at 85% 20%, rgba(138, 43, 226, 0.22) 0%, transparent 45%),
+    radial-gradient(circle at 50% 85%, rgba(0, 245, 212, 0.12) 0%, transparent 50%),
+    radial-gradient(circle at 50% 0%, #1e0938 0%, #0b0514 100%);
+  background-attachment: fixed;
+  color: var(--text-main);
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  line-height: 1.5;
+  overflow-x: hidden;
+  position: relative;
+}
+
+/* Textura urbana de brilhos/estrelas no fundo */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  opacity: 0.4;
+  background-image: 
+    radial-gradient(circle, rgba(255, 208, 230, 0.8) 1px, transparent 1.5px),
+    radial-gradient(circle, rgba(138, 43, 226, 0.6) 1px, transparent 1.5px);
+  background-size: 90px 90px, 150px 150px;
+  background-position: 0 0, 45px 45px;
+}
+
+/* Scrollbar Neon da Cerejinha */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-deep-night);
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, var(--cherry-hot), var(--purple-main));
+  border-radius: 20px;
+  border: 2px solid var(--bg-deep-night);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, var(--cherry-neon), var(--urban-cyan));
+}
+
+/* Tipografia Global */
+h1, h2, h3, h4 {
+  font-family: 'Space Grotesk', 'Syne', sans-serif;
+  letter-spacing: -0.5px;
+}
+
+button, input, select {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
